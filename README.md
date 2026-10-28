@@ -33,3 +33,19 @@ A Java-based geometric processing and visualization application built with Objec
  GUI Visualizers:
  - DrawCircle (extends JFrame) -> Renders 2D circular graphics
  - DrawCube   (extends JFrame) -> Renders 3D wireframe cube projection
+
+
+
+
+├── src/
+│   └── facproject/
+│       ├── Drawable.java      # Interface defining drawing contracts
+│       ├── Shape.java         # Base abstract class (color, creation date, area, perimeter)
+│       ├── ThreeDShape.java   # Abstract extension for 3D shapes (volume contract)
+│       ├── Circle.java        # 2D Circle implementation
+│       ├── Cube.java          # 3D Cube implementation
+│       ├── DrawCircle.java    # Swing JFrame for rendering circles
+│       ├── DrawCube.java      # Swing JFrame for rendering 3D wireframe cubes
+│       └── FacProject.java    # Main driver class (File I/O, validation, calculations)
+├── input.txt                  # Input data file
+└── sumAreas.txt                # Generated output file
